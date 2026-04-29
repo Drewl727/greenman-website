@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quick Quote Estimator | Green Man's Contracting &amp; Landscaping</title>
+  <meta name="description" content="Get a rough lawn care and landscaping price estimate in under a minute. Select your property size and services — Green Man's LLC, West Hartford, CT.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Lato:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ══════════════ NAVIGATION ══════════════ -->
+<header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand" aria-label="Green Man's Contracting &amp; Landscaping — Home">
+        <span class="nav-brand-name">Green Man's</span>
+        <span class="nav-brand-sub">Contracting &amp; Landscaping LLC</span>
+      </a>
+
+      <div class="nav-links" role="list">
+        <a href="index.html" role="listitem" data-nav="index.html">Home</a>
+        <a href="services.html" role="listitem" data-nav="services.html">Services</a>
+        <a href="estimator.html" role="listitem" data-nav="estimator.html" aria-current="page">Estimate</a>
+        <a href="contact.html" role="listitem" data-nav="contact.html">Contact</a>
+        <a href="tel:+18607682193" class="nav-cta-link" role="listitem" aria-label="Call us at (860) 768-2193">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-1z"/>
+          </svg>
+          (860) 768-2193
+        </a>
+      </div>
+
+      <a href="tel:+18607682193" class="nav-phone-mobile" aria-label="Call (860) 768-2193">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-1z"/>
+        </svg>
+        (860) 768-2193
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
+        <svg class="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="nav-mobile-menu" id="mobile-menu">
+      <div class="nav-mobile-links">
+        <a href="index.html" data-nav="index.html">Home</a>
+        <a href="services.html" data-nav="services.html">Services</a>
+        <a href="estimator.html" data-nav="estimator.html" aria-current="page">Get Estimate</a>
+        <a href="contact.html" data-nav="contact.html">Contact</a>
+        <a href="tel:+18607682193" class="nav-mobile-cta">Call (860) 768-2193</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- ══════════════ MAIN ══════════════ -->
+<main id="main">
+
+  <!-- ── PAGE HERO ─────────────────────────────────────────── -->
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <span class="page-hero-eyebrow">No Obligation</span>
+      <h1 class="page-hero-title">Quick Quote Estimator</h1>
+      <p class="page-hero-sub">
+        Answer 3–4 quick questions and get a rough price range in under a minute. Ray confirms your real quote after a free property walkthrough.
+      </p>
+    </div>
+    <div class="page-hero-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 52" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 52L60 40C120 28 240 4 360 0C480 -4 600 20 720 30C840 40 960 38 1080 28C1200 18 1320 2 1380 0L1440 0V52H0Z" fill="#F5F0E8"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- ── ESTIMATOR ──────────────────────────────────────────── -->
+  <section class="estimator-section" aria-labelledby="estimator-heading">
+    <div class="container">
+
+      <div class="section-head" style="margin-bottom:40px;">
+        <span class="section-eye">Step-by-Step</span>
+        <h2 class="section-title" id="estimator-heading">Build Your Estimate</h2>
+        <p class="section-desc">Select your lot size, the services you need, and how often — we'll show you a price range on the spot.</p>
+      </div>
+
+      <div class="estimator-card" role="form" aria-label="Lawn care quote estimator">
+
+        <!-- Progress Header -->
+        <div class="estimator-head" aria-live="polite" aria-atomic="true">
+          <div class="estimator-steps" role="list" aria-label="Estimator progress">
+            <div class="est-step active" data-dot="1" role="listitem" aria-label="Step 1: Property size">
+              <div class="est-dot">1</div>
+              <div class="est-step-label">Property<br>Size</div>
+            </div>
+            <div class="est-step" data-dot="2" role="listitem" aria-label="Step 2: Services">
+              <div class="est-dot">2</div>
+              <div class="est-step-label">Services<br>Needed</div>
+            </div>
+            <div class="est-step" data-dot="3" role="listitem" aria-label="Step 3: Frequency">
+              <div class="est-dot">3</div>
+              <div class="est-step-label">How<br>Often?</div>
+            </div>
+            <div class="est-step" data-dot="4" role="listitem" aria-label="Step 4: Your estimate">
+              <div class="est-dot">4</div>
+              <div class="est-step-label">Your<br>Estimate</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="estimator-body">
+
+          <!-- ── STEP 1: Property Size ── -->
+          <div class="est-panel active" data-step="1">
+            <h3 class="est-q">What's your property size?</h3>
+            <p class="est-hint">This helps estimate time and crew size. A rough guess is fine.</p>
+
+            <fieldset style="border:none; padding:0;">
+              <legend class="visually-hidden">Select your property lot size</legend>
+              <div class="est-radios">
+                <div class="est-radio">
+                  <input type="radio" name="size" id="size-small" value="small">
+                  <label for="size-small">
+                    <span class="radio-main">Small</span>
+                    <span class="radio-sub">Under 2,500 sq ft lot</span>
+                  </label>
+                </div>
+                <div class="est-radio">
+                  <input type="radio" name="size" id="size-medium" value="medium">
+                  <label for="size-medium">
+                    <span class="radio-main">Medium</span>
+                    <span class="radio-sub">2,500–6,000 sq ft</span>
+                  </label>
+                </div>
+                <div class="est-radio">
+                  <input type="radio" name="size" id="size-large" value="large">
+                  <label for="size-large">
+                    <span class="radio-main">Large</span>
+                    <span class="radio-sub">6,000–12,000 sq ft</span>
+                  </label>
+                </div>
+                <div class="est-radio">
+                  <input type="radio" name="size" id="size-xl" value="xl">
+                  <label for="size-xl">
+                    <span class="radio-main">XL</span>
+                    <span class="radio-sub">12,000+ sq ft</span>
+                  </label>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="est-nav">
+              <span class="est-step-count">Step 1 of 4</span>
+              <div class="est-nav-right">
+                <button class="btn btn-green est-next">Next &rarr;</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── STEP 2: Services ── -->
+          <div class="est-panel" data-step="2">
+            <h3 class="est-q">Which services do you need?</h3>
+            <p class="est-hint">Select all that apply. You can estimate one service or several at once.</p>
+
+            <fieldset style="border:none; padding:0;">
+              <legend class="visually-hidden">Select the services you need</legend>
+              <div class="est-checks">
+                <label class="est-check">
+                  <input type="checkbox" name="service" value="weekly_mowing">
+                  <span>Weekly Lawn Mowing</span>
+                </label>
+                <label class="est-check">
+                  <input type="checkbox" name="service" value="biweekly_mowing">
+                  <span>Bi-Weekly Mowing</span>
+                </label>
+                <label class="est-check">
+                  <input type="checkbox" name="service" value="spring_cleanup">
+                  <span>Spring Cleanup</span>
+                </label>
+                <label class="est-check">
+                  <input type="checkbox" name="service" value="fall_cleanup">
+                  <span>Fall Cleanup</span>
+                </label>
+                <label class="est-check">
+                  <input type="checkbox" name="service" value="mulching">
+                  <span>Mulching</span>
+                </label>
+                <label class="est-check">
+                  <input type="checkbox" name="service" value="hedge_trimming">
+                  <span>Hedge / Shrub Trimming</span>
+                </label>
+                <label class="est-check">
+                  <input type="checkbox" name="service" value="snow_removal">
+                  <span>Snow Removal (Seasonal)</span>
+                </label>
+                <label class="est-check">
+                  <input type="checkbox" name="service" value="power_washing">
+                  <span>Power Washing</span>
+                </label>
+                <label class="est-check">
+                  <input type="checkbox" name="service" value="gutter_cleaning">
+                  <span>Gutter Cleaning</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="est-nav">
+              <button class="btn btn-outline btn-sm est-back">&larr; Back</button>
+              <span class="est-step-count">Step 2 of 4</span>
+              <div class="est-nav-right">
+                <button class="btn btn-green est-next">Next &rarr;</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── STEP 3: Frequency (mowing only) ── -->
+          <div class="est-panel" data-step="3">
+            <h3 class="est-q">How often do you need mowing?</h3>
+            <p class="est-hint">This helps calculate your per-visit estimate.</p>
+
+            <fieldset style="border:none; padding:0;">
+              <legend class="visually-hidden">Select mowing frequency</legend>
+              <div class="est-radios" style="grid-template-columns:1fr;">
+                <div class="est-radio">
+                  <input type="radio" name="frequency" id="freq-weekly" value="weekly">
+                  <label for="freq-weekly">
+                    <span class="radio-main">Weekly</span>
+                    <span class="radio-sub">Lawn stays consistently manicured</span>
+                  </label>
+                </div>
+                <div class="est-radio">
+                  <input type="radio" name="frequency" id="freq-biweekly" value="biweekly">
+                  <label for="freq-biweekly">
+                    <span class="radio-main">Bi-Weekly</span>
+                    <span class="radio-sub">Every two weeks — great for most yards</span>
+                  </label>
+                </div>
+                <div class="est-radio">
+                  <input type="radio" name="frequency" id="freq-onetime" value="onetime">
+                  <label for="freq-onetime">
+                    <span class="radio-main">One-Time Visit</span>
+                    <span class="radio-sub">Just need it done once right now</span>
+                  </label>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="est-nav">
+              <button class="btn btn-outline btn-sm est-back">&larr; Back</button>
+              <span class="est-step-count">Step 3 of 4</span>
+              <div class="est-nav-right">
+                <button class="btn btn-green est-next">See My Estimate &rarr;</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── STEP 4: Results ── -->
+          <div class="est-panel" data-step="4">
+            <h3 class="est-q">Your Rough Estimate</h3>
+            <p class="est-hint">Based on your selections. Ray will walk your property and confirm the real number — free.</p>
+
+            <div class="est-result-box" role="region" aria-label="Estimated price range">
+              <div class="est-result-label">Estimated Range</div>
+              <div class="est-result-range" id="est-range">—</div>
+              <div class="est-result-unit" id="est-unit"></div>
+              <div class="est-tags" id="est-tags" aria-label="Selected services"></div>
+            </div>
+
+            <div class="est-snow-note" id="est-snow-note" style="display:none;" role="note">
+              Snow removal contract pricing is seasonal — <strong>call Ray for an exact quote:</strong> <a href="tel:+18607682193" style="color:inherit; font-weight:700;">(860) 768-2193</a>
+            </div>
+
+            <p class="est-disclaimer">
+              This is a rough ballpark only. Actual pricing depends on your specific property, access, condition, and scope. Ray gives every real quote for free after a quick walkthrough — no obligation.
+            </p>
+
+            <div class="est-actions">
+              <a id="est-sms" href="sms:+18607682193" class="btn btn-green">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                </svg>
+                Text Us This Estimate
+              </a>
+              <a href="contact.html" class="btn btn-outline">
+                Submit a Quote Request
+              </a>
+            </div>
+
+            <div class="est-nav" style="justify-content:center;">
+              <button id="est-reset" class="btn btn-sm" style="background:var(--cream); color:var(--text-mid); border-color:var(--cream-dark);">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 12a9 9 0 101.5-5.1"/><path d="M3 3v4h4"/>
+                </svg>
+                Recalculate
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Pricing reference note -->
+      <div style="max-width:800px; margin:32px auto 0; padding:20px 24px; background:var(--white); border:1px solid var(--cream-dark); border-radius:var(--radius);">
+        <h3 style="font-family:var(--font-display); font-size:.82rem; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:var(--forest); margin-bottom:12px;">Pricing Reference</h3>
+        <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(200px, 1fr)); gap:8px 24px;">
+          <div style="font-size:.8rem; color:var(--text-mid);">Small lot mowing: <strong>$35–$55/visit</strong></div>
+          <div style="font-size:.8rem; color:var(--text-mid);">Medium lot mowing: <strong>$55–$80/visit</strong></div>
+          <div style="font-size:.8rem; color:var(--text-mid);">Large lot mowing: <strong>$80–$120/visit</strong></div>
+          <div style="font-size:.8rem; color:var(--text-mid);">XL lot mowing: <strong>$120–$175/visit</strong></div>
+          <div style="font-size:.8rem; color:var(--text-mid);">Spring/fall cleanup: <strong>$75–$200</strong></div>
+          <div style="font-size:.8rem; color:var(--text-mid);">Mulching: <strong>$50–$150</strong></div>
+          <div style="font-size:.8rem; color:var(--text-mid);">Hedge trimming: <strong>$60–$120</strong></div>
+          <div style="font-size:.8rem; color:var(--text-mid);">Power washing: <strong>$75–$200</strong></div>
+          <div style="font-size:.8rem; color:var(--text-mid);">Gutter cleaning: <strong>$85–$175</strong></div>
+          <div style="font-size:.8rem; color:var(--text-mid);">Snow removal: <strong>Call for quote</strong></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── BOTTOM CTA ─────────────────────────────────────────── -->
+  <section style="background:var(--forest-dark); padding:56px 0;" aria-labelledby="est-page-cta">
+    <div class="container" style="text-align:center; display:flex; flex-direction:column; align-items:center; gap:20px;">
+      <h2 id="est-page-cta" style="font-family:var(--font-display); font-size:clamp(1.4rem,4vw,2.2rem); font-weight:700; color:var(--white); text-transform:uppercase;">
+        Ready to Book a Walkthrough?
+      </h2>
+      <p style="color:rgba(245,240,232,.7); max-width:46ch; line-height:1.65;">
+        The estimate is the starting point. Ray walks every property before giving a final number — free, no pressure.
+      </p>
+      <div style="display:flex; flex-wrap:wrap; gap:14px; justify-content:center;">
+        <a href="contact.html" class="btn btn-primary">Send a Quote Request</a>
+        <a href="tel:+18607682193" class="btn btn-secondary">Call (860) 768-2193</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="site-footer" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div>
+        <div class="footer-brand-name">Green Man's Contracting &amp; Landscaping LLC</div>
+        <div class="footer-tagline">"Your Yard. Your Home. Done Right."</div>
+        <p class="footer-desc">A family-run contracting &amp; landscaping company proudly serving West Hartford and surrounding Connecticut communities.</p>
+        <div class="footer-contacts">
+          <div class="footer-contact-row">
+            <svg class="footer-contact-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-1z"/></svg>
+            <a href="tel:+18607682193">(860) 768-2193</a>
+          </div>
+          <div class="footer-contact-row">
+            <svg class="footer-contact-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:Greenman.contracting.ct@gmail.com">Greenman.contracting.ct@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Services</div>
+        <nav class="footer-links" aria-label="Services navigation">
+          <a href="services.html#lawn-mowing"><span class="footer-links-dot" aria-hidden="true"></span>Lawn Mowing</a>
+          <a href="services.html#landscaping"><span class="footer-links-dot" aria-hidden="true"></span>Landscaping</a>
+          <a href="services.html#snow"><span class="footer-links-dot" aria-hidden="true"></span>Snow Removal</a>
+          <a href="services.html#cleanups"><span class="footer-links-dot" aria-hidden="true"></span>Cleanups</a>
+          <a href="services.html#flooring"><span class="footer-links-dot" aria-hidden="true"></span>Flooring</a>
+        </nav>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <nav class="footer-links" aria-label="Site navigation">
+          <a href="index.html"><span class="footer-links-dot" aria-hidden="true"></span>Home</a>
+          <a href="services.html"><span class="footer-links-dot" aria-hidden="true"></span>All Services</a>
+          <a href="estimator.html"><span class="footer-links-dot" aria-hidden="true"></span>Get an Estimate</a>
+          <a href="contact.html"><span class="footer-links-dot" aria-hidden="true"></span>Contact</a>
+          <a href="tel:+18607682193"><span class="footer-links-dot" aria-hidden="true"></span>Call Us Now</a>
+        </nav>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2024 Green Man's Contracting &amp; Landscaping LLC. All rights reserved.</p>
+      <span class="footer-insured">Fully Insured</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/estimator.js"></script>
+</body>
+</html>
